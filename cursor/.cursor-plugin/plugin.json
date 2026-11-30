@@ -1,0 +1,14 @@
+{
+  "name": "customermates",
+  "displayName": "Customermates",
+  "version": "1.0.0",
+  "description": "Connect Cursor to the Customermates CRM through its MCP endpoint: read and write contacts, organizations, deals and tasks, search your company knowledge base, and run a draft-only follow-up pass.",
+  "author": {
+    "name": "Customermates"
+  },
+  "homepage": "https://customermates.com/docs/mcp",
+  "repository": "https://github.com/benjiwagner/customermates-plugins",
+  "license": "MIT",
+  "keywords": ["crm", "mcp", "customermates", "sales", "contacts", "deals", "knowledge-base"],
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "customermates",
+  "owner": {
+    "name": "Customermates"
+  },
+  "metadata": {
+    "description": "The Customermates plugin for Cursor: the hosted Customermates MCP server plus skills for working in the CRM.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "customermates",
+      "source": "./cursor",
+      "description": "Connect Cursor to the Customermates CRM through its hosted MCP server, with skills for CRM work and draft-only follow-ups."
+    }
+  ]
+}

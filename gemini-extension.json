@@ -1,0 +1,12 @@
+{
+  "name": "customermates",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to the Customermates CRM through its hosted MCP server: contacts, organizations, deals, tasks and the company knowledge base.",
+  "mcpServers": {
+    "customermates": {
+      "httpUrl": "https://customermates.com/api/v1/mcp",
+      "description": "Customermates CRM (hosted). Signs in with OAuth on first use."
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

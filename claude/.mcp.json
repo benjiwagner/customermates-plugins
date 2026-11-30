@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "customermates": {
+      "type": "http",
+      "url": "https://customermates.com/api/v1/mcp"
+    }
+  }
+}
