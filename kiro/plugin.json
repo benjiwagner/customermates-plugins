@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "customermates",
+  "version": "1.0.0",
+  "description": "Connect Kiro to the Customermates CRM through its hosted MCP server: read and write contacts, organizations, deals and tasks, search your company knowledge base, and run a draft-only follow-up pass over client conversations.",
+  "author": {
+    "name": "Customermates",
+    "url": "https://customermates.com"
+  },
+  "homepage": "https://customermates.com/docs/mcp",
+  "repository": "https://github.com/benjiwagner/customermates-plugins",
+  "license": "MIT",
+  "keywords": ["crm", "customermates", "sales", "contacts", "deals", "follow-up", "knowledge-base"]
+}
