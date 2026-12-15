@@ -1,6 +1,6 @@
-# Customermates plugins for Claude, Cursor, Gemini CLI and Kiro
+# Customermates plugins for Claude, Cursor, Gemini CLI, Kiro and ChatGPT
 
-This repository holds the AI client plugins for [Customermates](https://customermates.com), a source-available CRM with a hosted MCP server. Each plugin connects one AI client to the same server, `https://customermates.com/api/v1/mcp`, and adds two skills: `customermates-crm` (how to work in a Customermates workspace safely) and `customermates-follow-up` (a draft-only follow-up pass over client conversations).
+This repository holds the AI client plugins for [Customermates](https://customermates.com), an open-source CRM with a hosted MCP server. Each plugin connects one AI client to the hosted server, `https://customermates.com/api/v1/mcp` (the ChatGPT plugin uses its directory edition), and adds two skills: `customermates-crm` (how to work in a Customermates workspace safely) and `customermates-follow-up` (a draft-only follow-up pass over client conversations).
 
 | Client | Folder | Manifest |
 | --- | --- | --- |
@@ -8,6 +8,9 @@ This repository holds the AI client plugins for [Customermates](https://customer
 | Cursor | [`cursor/`](cursor/) | `cursor/.cursor-plugin/plugin.json`, listed in `.cursor-plugin/marketplace.json` |
 | Gemini CLI | repository root | `gemini-extension.json`, `GEMINI.md`, `skills/` |
 | Kiro (power) | [`kiro/`](kiro/) | `kiro/plugin.json` (Agent Plugins format), `kiro/mcp.json`, `kiro/dev.kiro/INSTRUCTIONS.md`, `kiro/skills/` |
+| ChatGPT and Codex | [`chatgpt/`](chatgpt/) | `chatgpt/plugin.json` (Agent Plugins format with OpenAI listing metadata), `chatgpt/mcp.json`, `chatgpt/skills/` |
+
+The ChatGPT plugin uses the directory edition of the server, `https://customermates.com/api/v1/mcp/directory`, which leaves out chat app, social media and LinkedIn tools and holds outward actions until the user confirms them. See [`chatgpt/README.md`](chatgpt/README.md).
 
 None of the plugins runs local code or installs packages. Sign-in is the OAuth flow of Customermates: on first use you sign in to your Customermates account and approve the connection for one workspace, and no key is stored in a file.
 
@@ -35,4 +38,4 @@ Replace `https://customermates.com/api/v1/mcp` with `<BASE_URL>/api/v1/mcp` of y
 
 ## License
 
-The files in this repository are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is source-available, not open source, and is licensed separately as described in its own repository.
+The files in this repository are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is open source under the Sustainable Use License, as described in its own repository.

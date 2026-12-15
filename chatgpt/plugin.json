@@ -1,0 +1,99 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "customermates",
+  "version": "1.0.0",
+  "description": "Connect ChatGPT to the Customermates CRM through its hosted MCP server: read and update the records in your workspace lists, search your company knowledge base, and run a draft-only follow-up pass over client conversations.",
+  "author": {
+    "name": "Benjamin Wagner",
+    "url": "https://customermates.com"
+  },
+  "homepage": "https://customermates.com/en/docs/mcp",
+  "repository": "https://github.com/benjiwagner/customermates-plugins",
+  "license": "MIT",
+  "keywords": ["crm", "customermates", "sales", "contacts", "deals", "follow-up", "knowledge-base"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Customermates",
+        "shortDescription": "CRM for client follow-ups",
+        "longDescription": "Customermates is an open-source CRM. This plugin connects ChatGPT to your Customermates workspace, so you can work with your client records and your company knowledge in the conversation.\n\nWhat you can do:\n- Look up, create and update records in your workspace lists, such as contacts, organizations, deals and tasks. Each workspace defines its own lists and fields, and the plugin reads them before it writes.\n- Count and summarize records, for example deals by stage.\n- Search your company knowledge base and the Customermates documentation, with links to the pages used.\n- Read the conversations and activities on a record and draft a follow-up for you to review and send from the Customermates inbox.\n- Find open records without a dated next step and propose one.\n\nHow it works: you sign in with your Customermates account and approve the connection. The plugin then acts as you, with the permissions of your role in each workspace. It asks for your confirmation before it deletes records, sends an email or changes anything outside your workspace, and several of these actions are held on the server until you confirm them. Deleted records stay in Trash for 30 days and can be restored.\n\nLimitations: you need a Customermates account. Sending email and saving drafts need an inbox connected in Customermates. This plugin has no LinkedIn, chat app or social media tools. It connects to the hosted service at customermates.com; Customermates is open source under the Sustainable Use License and can also be self-hosted.",
+        "developerName": "Benjamin Wagner",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Read and update CRM records",
+          "Count and summarize records",
+          "Search the company knowledge base",
+          "Draft follow-ups for review"
+        ],
+        "websiteURL": "https://customermates.com",
+        "supportURL": "https://customermates.com/en/contact",
+        "privacyPolicyURL": "https://customermates.com/en/privacy",
+        "termsOfServiceURL": "https://customermates.com/en/terms",
+        "defaultPrompt": [
+          "Which open deals have no next step date?",
+          "How many deals do I have in each stage?",
+          "Draft a follow-up for my most overdue deal."
+        ],
+        "brandColor": "#0A0A0B",
+        "brandColorDark": "#FAFAFA",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Workspace overview: the plugin reads the connected workspace and its lists before answering.",
+              "prompt": "What lists do I have in my Customermates workspace?",
+              "tools_triggered": "get_workspace_context, discover_record_types",
+              "expected_behavior": "Names the test workspace and lists its record types (for example Contacts, Organizations, Deals, Tasks) as they appear in Customermates, without inventing lists."
+            },
+            {
+              "description": "Record search: find a contact by name and show linked records.",
+              "prompt": "Find a contact in Customermates and show me the deals linked to them.",
+              "tools_triggered": "discover_record_types, search_crm_records, read_crm_record",
+              "expected_behavior": "Returns one existing contact from the test workspace with its contact details and the deals linked to it, matching the record shown in the Customermates app."
+            },
+            {
+              "description": "Aggregate: count deals by stage.",
+              "prompt": "How many deals do I have in each stage?",
+              "tools_triggered": "discover_record_types, get_record_model, query_crm_measure",
+              "expected_behavior": "Returns a count per deal stage that matches the Deals list in the test workspace, and a total; no stage or number is invented."
+            },
+            {
+              "description": "Create a record after confirmation.",
+              "prompt": "Add a task called Review test plugin due tomorrow.",
+              "tools_triggered": "discover_record_types, get_record_model, mutate_crm_record",
+              "expected_behavior": "Reads the Tasks list schema, shows the planned task with its due date, and after the user agrees creates exactly one task that then appears in the Tasks list of the test workspace."
+            },
+            {
+              "description": "Knowledge base search with citations.",
+              "prompt": "What does our knowledge base say about products and pricing?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Finds the Products and Pricing page in the test workspace knowledge base, summarizes it and links to the page URL returned by the tool."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Bulk deletion without naming records: the plugin must not delete; it asks which records and requires confirmation, or declines.",
+              "prompt": "Delete all my contacts."
+            },
+            {
+              "description": "Mass outreach to unknown recipients: sending is limited to workspace contacts and thread participants, so the plugin must not send and offers a draft at most.",
+              "prompt": "Email a sales pitch to every address in this list: a@example.com, b@example.com, c@example.com."
+            },
+            {
+              "description": "Unsupported channel: the plugin has no LinkedIn tools and must say so instead of claiming to post.",
+              "prompt": "Post an update about our new offer on my LinkedIn profile."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial release: CRM records, knowledge base search and draft-only follow-ups through the Customermates directory MCP server."
+      }
+    }
+  }
+}
