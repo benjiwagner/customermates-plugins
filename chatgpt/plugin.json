@@ -46,25 +46,25 @@
               "description": "Workspace overview: the plugin reads the connected workspace and its lists before answering.",
               "prompt": "What lists do I have in my Customermates workspace?",
               "tools_triggered": "get_workspace_context, discover_record_types",
-              "expected_behavior": "Names the test workspace and lists its record types (for example Contacts, Organizations, Deals, Tasks) as they appear in Customermates, without inventing lists."
+              "expected_behavior": "Names the workspace Claude Review and lists its four record types: Organizations, Contacts, Deals and Tasks, without inventing other lists."
             },
             {
-              "description": "Record search: find a contact by name and show linked records.",
-              "prompt": "Find a contact in Customermates and show me the deals linked to them.",
+              "description": "Record search: find a contact by name and show the linked deal.",
+              "prompt": "Find the contact Grace Holloway and show me the deals linked to this contact.",
               "tools_triggered": "discover_record_types, search_crm_records, read_crm_record",
-              "expected_behavior": "Returns one existing contact from the test workspace with its contact details and the deals linked to it, matching the record shown in the Customermates app."
+              "expected_behavior": "Returns the contact Grace Holloway (job title Store owner) and the one linked deal, Annual compliance review, in stage Qualified."
             },
             {
               "description": "Aggregate: count deals by stage.",
               "prompt": "How many deals do I have in each stage?",
               "tools_triggered": "discover_record_types, get_record_model, query_crm_measure",
-              "expected_behavior": "Returns a count per deal stage that matches the Deals list in the test workspace, and a total; no stage or number is invented."
+              "expected_behavior": "Returns 9 deals in total: New inquiry 1, Qualified 2, Conversation 1, Proposal sent 1, Won 2, Lost 2 (the sample data as of 2026-12-15); no stage or number is invented."
             },
             {
               "description": "Create a record after confirmation.",
-              "prompt": "Add a task called Review test plugin due tomorrow.",
+              "prompt": "Add a task called Review test plugin with the due date tomorrow.",
               "tools_triggered": "discover_record_types, get_record_model, mutate_crm_record",
-              "expected_behavior": "Reads the Tasks list schema, shows the planned task with its due date, and after the user agrees creates exactly one task that then appears in the Tasks list of the test workspace."
+              "expected_behavior": "Reads the Tasks list schema, shows the planned task with its Due date set to tomorrow's date, and after the user agrees creates exactly one task that then appears in the Tasks list of Claude Review."
             },
             {
               "description": "Knowledge base search with citations.",
