@@ -1,7 +1,7 @@
 {
   "name": "customermates",
   "displayName": "Customermates",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Connect Claude to the Customermates CRM through its hosted MCP server: read and write contacts, organizations, deals and tasks, search your company knowledge base, and run a draft-only follow-up pass over client conversations.",
   "author": {
     "name": "Customermates",

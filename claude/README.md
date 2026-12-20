@@ -4,13 +4,9 @@ Connects Claude (claude.ai chat, Cowork and Claude Code) to [Customermates](http
 
 ## What it adds
 
-- **The `customermates` MCP server**, a remote HTTP server at https://customermates.com/api/v1/mcp. The plugin runs no local code and installs nothing on your machine.
+- **The `customermates` MCP server**, a remote HTTP server at https://customermates.com/api/v1/mcp. The plugin runs no local code.
 - **The `customermates-crm` skill**: the workflow the server expects. Claude reads the workspace context and the record model first, changes records only through `mutate_crm_record` with the latest version, and asks you before it deletes anything or sends a message.
 - **The `customermates-follow-up` skill**: one follow-up pass over open client conversations. Claude finds records without a dated next step, drafts one reply per conversation in the inbox for you to review, and proposes the next step date. It never sends a message.
-
-## Setup
-
-Add the plugin from the Claude plugin directory. The [MCP reference](https://customermates.com/docs/mcp) describes the setup for each Claude app.
 
 ## Sign-in and data
 
@@ -20,7 +16,7 @@ Everything the plugin does goes through that one server. Requests carry the reco
 
 ## Self-hosted instance
 
-Customermates can run on your own server. To use this plugin with it, point the plugin's server address to the MCP endpoint of your instance, as the [self-hosting guide](https://customermates.com/docs/self-hosting) describes. A self-hosted server offers fewer tools than Customermates Cloud: the messaging, social and routine tools need the cloud plan.
+Customermates can also run on your own server, as the [self-hosting guide](https://customermates.com/docs/self-hosting) describes. A self-hosted server offers fewer tools than Customermates Cloud: the messaging, social and routine tools need the cloud plan.
 
 ## Links
 
