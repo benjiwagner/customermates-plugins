@@ -5,7 +5,7 @@ description: Work with a Customermates CRM through its MCP server. Use when the 
 
 # Customermates CRM
 
-Customermates exposes the CRM to MCP clients at `https://customermates.com/api/v1/mcp` (or `<BASE_URL>/api/v1/mcp` on a self-hosted instance). Each workspace defines its own lists, fields and relationships, so never assume a schema.
+Customermates exposes the CRM to MCP clients at https://customermates.com/api/v1/mcp (a self-hosted instance serves it at the same path on its own address). Each workspace defines its own lists, fields and relationships, so never assume a schema.
 
 ## Workflow
 
