@@ -14,7 +14,7 @@ Add the plugin from the Claude plugin directory. The [MCP reference](https://cus
 
 ## Sign-in and data
 
-On first use Claude starts the OAuth sign-in of Customermates: you sign in to your Customermates account and approve the connection for one workspace. The plugin stores no key or password, and it reads no credentials from your machine.
+On first use Claude starts the OAuth sign-in of Customermates: you sign in to your Customermates account and approve the connection for one workspace. The plugin keeps nothing on your machine and reads nothing from it.
 
 Everything the plugin does goes through that one server. Requests carry the records, messages and knowledge base pages that Claude reads or writes in your workspace, and they go only to `customermates.com` (or to the address of your own instance, see below). Customermates handles that data under its [privacy policy](https://customermates.com/privacy). The connection acts as the user who approved it, with that user's permissions.
 
