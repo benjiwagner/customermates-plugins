@@ -1,6 +1,6 @@
 # Customermates plugins for Claude, Cursor, Gemini CLI, Kiro and ChatGPT
 
-This repository holds the AI client plugins for [Customermates](https://customermates.com), an open-source CRM with a hosted MCP server. Each plugin connects one AI client to the hosted server, `https://customermates.com/api/v1/mcp` (the ChatGPT plugin uses its directory edition), and adds two skills: `customermates-crm` (how to work in a Customermates workspace safely) and `customermates-follow-up` (a draft-only follow-up pass over client conversations).
+This repository holds the AI client plugins for [Customermates](https://customermates.com), a source-available CRM with a hosted MCP server. Each plugin connects one AI client to the hosted server, `https://customermates.com/api/v1/mcp` (the ChatGPT plugin uses its directory edition), and adds two skills: `customermates-crm` (how to work in a Customermates workspace safely) and `customermates-follow-up` (a draft-only follow-up pass over client conversations).
 
 | Client | Folder | Manifest |
 | --- | --- | --- |
@@ -38,4 +38,4 @@ Replace `https://customermates.com/api/v1/mcp` with `<BASE_URL>/api/v1/mcp` of y
 
 ## License
 
-The files in this repository are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is open source under the Sustainable Use License, as described in its own repository.
+The files in this repository are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is source-available, not open source, and is licensed separately under the Sustainable Use License, as described in its own repository.

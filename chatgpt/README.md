@@ -25,4 +25,4 @@ Upload it on the OpenAI Platform under **Plugins**, **Upload new or existing plu
 
 ## License
 
-The files in this folder are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is open source under the Sustainable Use License, as described in its own repository.
+The files in this folder are licensed under the MIT License, see [`LICENSE`](LICENSE). Customermates itself is source-available, not open source, and is licensed separately under the Sustainable Use License, as described in its own repository.
