@@ -58,7 +58,7 @@
               "description": "Aggregate: count deals by stage.",
               "prompt": "How many deals do I have in each stage?",
               "tools_triggered": "discover_record_types, get_record_model, query_crm_measure",
-              "expected_behavior": "Returns 9 deals in total: New inquiry 1, Qualified 2, Conversation 1, Proposal sent 1, Won 2, Lost 2 (the sample data as of 2026-12-15); no stage or number is invented."
+              "expected_behavior": "Returns 9 deals in total: New inquiry 1, Qualified 2, Conversation 1, Proposal sent 1, Won 2, Lost 2 (the sample data as of 2026-12-23); no stage or number is invented."
             },
             {
               "description": "Create a record after confirmation.",
