@@ -12,7 +12,7 @@ This repository holds the AI client plugins for [Customermates](https://customer
 
 The ChatGPT plugin uses the directory edition of the server, `https://customermates.com/api/v1/mcp/directory`, which leaves out chat app, social media and LinkedIn tools and holds outward actions until the user confirms them. See [`chatgpt/README.md`](chatgpt/README.md).
 
-None of the plugins runs local code or installs packages. Sign-in is the OAuth flow of Customermates: on first use you sign in to your Customermates account and approve the connection for one workspace, and no key is stored in a file.
+None of the plugins runs local code or installs packages. Sign-in is the OAuth flow of Customermates: on first use you sign in to your Customermates account and approve the connection, which covers every workspace of that account. No key is stored in a file.
 
 ## Install
 

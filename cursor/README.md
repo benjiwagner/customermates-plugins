@@ -10,7 +10,7 @@ Connects Cursor to [Customermates](https://customermates.com), a source-availabl
 
 ## Install
 
-Add the plugin from the Cursor marketplace, or copy the `mcpServers` block of `mcp.json` into `~/.cursor/mcp.json` (global) or `<project>/.cursor/mcp.json` (per project). Cursor starts the OAuth sign-in on first use, where you sign in to Customermates and approve the connection for one workspace. No key is stored in a file.
+Add the plugin from the Cursor marketplace, or copy the `mcpServers` block of `mcp.json` into `~/.cursor/mcp.json` (global) or `<project>/.cursor/mcp.json` (per project). Cursor starts the OAuth sign-in on first use, where you sign in to Customermates and approve the connection, which covers every workspace of your account. No key is stored in a file.
 
 ## Self-hosted instance
 

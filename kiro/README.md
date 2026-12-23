@@ -18,7 +18,7 @@ In Kiro, open the Powers panel, choose **Add Custom Power**, then **Import power
 https://github.com/benjiwagner/customermates-plugins/tree/main/kiro
 ```
 
-Kiro starts the OAuth sign-in on first use, where you sign in to Customermates and approve the connection for one workspace. No key is stored in a file.
+Kiro starts the OAuth sign-in on first use, where you sign in to Customermates and approve the connection, which covers every workspace of your account. No key is stored in a file.
 
 ## Self-hosted instance
 
