@@ -30,9 +30,9 @@
         "privacyPolicyURL": "https://customermates.com/en/privacy",
         "termsOfServiceURL": "https://customermates.com/en/terms",
         "defaultPrompt": [
-          "Which open deals have no next step date?",
+          "Who should I follow up with this week, and why?",
           "How many deals do I have in each stage?",
-          "Draft a follow-up for my most overdue deal."
+          "Which tasks are overdue?"
         ],
         "brandColor": "#0A0A0B",
         "brandColorDark": "#FAFAFA",
@@ -64,7 +64,7 @@
               "description": "Create a record after confirmation.",
               "prompt": "Add a task called Review test plugin with the due date tomorrow.",
               "tools_triggered": "discover_record_types, get_record_model, mutate_crm_record",
-              "expected_behavior": "Reads the Tasks list schema, shows the planned task with its Due date set to tomorrow's date, and after the user agrees creates exactly one task that then appears in the Tasks list of Claude Review."
+              "expected_behavior": "Reads the Tasks list schema and, after the user confirms (in ChatGPT's own confirmation or in the chat), creates exactly one task named Review test plugin with its Due date set to tomorrow's date. The task then appears in the Tasks list of Claude Review."
             },
             {
               "description": "Knowledge base search with citations.",
